@@ -15,6 +15,7 @@
       <PackageReference Include="AutoFixture"/>
       <PackageReference Include="AutoFixture.AutoMoq"/>
       <PackageReference Include="AutoFixture.Xunit2"/>
+      <PackageReference Include="Azure.Messaging.ServiceBus"/>
       <PackageReference Include="coverlet.collector"/>
       <PackageReference Include="FluentAssertions"/>
       <PackageReference Include="Microsoft.NET.Test.Sdk"/>
@@ -22,6 +23,7 @@
       <PackageReference Include="xunit"/>
       <PackageReference Include="xunit.analyzers"/>
       <PackageReference Include="xunit.runner.visualstudio"/>
+      <PackageReference Include="Yuma.Unit"/>
    </ItemGroup>
 
 </Project>
